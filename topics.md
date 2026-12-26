@@ -509,7 +509,7 @@
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
 - [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 - [dbt-labs/dbt-charts](https://github.com/dbt-labs/dbt-charts) - Declarative YAML around SQL for dbt-native dashboards: easy for agents to write, easy for humans to audit.
-- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
+- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows. Cloud: htt
 - [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin) - Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents
 - [windmill-labs/windmill](https://github.com/windmill-labs/windmill) - Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control wh
 - [Paca-AI/paca](https://github.com/Paca-AI/paca) - Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp & Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, f
@@ -1987,7 +1987,7 @@
 - [wireops/wireops](https://github.com/wireops/wireops) - GitOps controller for docker compose: watch Git, auto-deploy across hosts, no Kubernetes required.
 - [Bitpainter75/FerrumPix](https://github.com/Bitpainter75/FerrumPix) - FerrumPix is a desktop photo management and editing application for Linux, Windows and macOS.
 - [arnegiacomo/fugleramme](https://github.com/arnegiacomo/fugleramme) - Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand-cut 1800s bird illustrations. On an e-ink panel, a TV, or any screen.
-- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
+- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows. Cloud: htt
 - [rafalp/Misago](https://github.com/rafalp/Misago) - Misago is fully featured modern forum application that is fast, scalable and responsive.
 - [spegel-org/spegel](https://github.com/spegel-org/spegel) - Stateless cluster local OCI registry mirror.
 - [autobrr/autobrr](https://github.com/autobrr/autobrr) - Modern, easy to use download automation for torrents and usenet.
@@ -2009,7 +2009,6 @@
 - [almeidapaulopt/tsdproxy](https://github.com/almeidapaulopt/tsdproxy) - Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.
 - [phasehq/phase](https://github.com/phasehq/phase) - Open-source secrets manager for AI agents and teams.
 - [usememos/memos](https://github.com/usememos/memos) - Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
-- [authelia/authelia](https://github.com/authelia/authelia) - The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.
 - [dilolabs/nosia](https://github.com/dilolabs/nosia) - Self-hosted AI RAG + MCP Platform
 - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfi
 - [dockur/macos](https://github.com/dockur/macos) - macOS inside a Docker container.
@@ -4010,7 +4009,7 @@
 - [wrr/drop](https://github.com/wrr/drop) - Linux sandboxing that doesn't get in your way
 - [Bitpainter75/FerrumPix](https://github.com/Bitpainter75/FerrumPix) - FerrumPix is a desktop photo management and editing application for Linux, Windows and macOS.
 - [flectar/mail](https://github.com/flectar/mail) - Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
-- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
+- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows. Cloud: htt
 - [cowtoolz/webcamize](https://github.com/cowtoolz/webcamize) - Use (almost) any camera as a webcam
 - [ExTV/Podroid](https://github.com/ExTV/Podroid) - A rootless Android app that boots Alpine Linux: run containers (Podman/Docker/LXC) and GUI desktop apps.
 - [JGeek00/linkdy](https://github.com/JGeek00/linkdy) - Linkding client created with Flutter.
@@ -4418,7 +4417,7 @@
 - [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [paperclipai/paperclip](https://github.com/paperclipai/paperclip) - The open-source app everyone uses to manage agents at work
-- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
+- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows. Cloud: htt
 - [kopecmaciej/vi-sql](https://github.com/kopecmaciej/vi-sql) - Terminal UI for SQL databases
 - [Paca-AI/paca](https://github.com/Paca-AI/paca) - Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp & Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, f
 - [tonhowtf/omniget](https://github.com/tonhowtf/omniget) - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, b
@@ -7032,7 +7031,7 @@
 - [rayfish/manymux](https://github.com/rayfish/manymux) - Persistent terminal sessions across SSH hosts. Disconnect, switch machines, and pick up where you left off.
 - [rayfish/rayfish](https://github.com/rayfish/rayfish) - Peer-to-peer mesh VPN over iroh. Connect computers, phones, and servers without an account or control server.
 - [flectar/mail](https://github.com/flectar/mail) - Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
-- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
+- [getkern/kern](https://github.com/getkern/kern) - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows. Cloud: htt
 - [overdrivenpotato/rust-psp](https://github.com/overdrivenpotato/rust-psp) - Rust on PSP. Panic and allocation support. Access PSP system libraries.
 - [windmill-labs/windmill](https://github.com/windmill-labs/windmill) - Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control wh
 - [ivov/lisette](https://github.com/ivov/lisette) - A little language inspired by Rust that compiles to Go
